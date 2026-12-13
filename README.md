@@ -1,18 +1,12 @@
 <h1 align="center">Hi, I'm Benoit Adam 👋</h1>
 
 <h3 align="center">
-  Web Developer • Open-Source Enthusiast • Software Experimenter
+  Web Developer • Open-Source Enthusiast • Software Experimenter • AI Enthusiast
 </h3>
 
 <p align="center">
   I build websites, tools, themes, and experimental software while exploring
   low-level programming, emulation, and retro gaming projects.
-</p>
-
-<p align="center">
-  <a href="https://benoitsakote.netlify.app/">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/benoit-sakote/en/">LinkedIn</a> •
-  <a href="https://github.com/BenoitAdam">GitHub</a>
 </p>
 
 ---
@@ -50,6 +44,7 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![PrestaShop](https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
