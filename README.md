@@ -9,20 +9,6 @@
   low-level programming, emulation, and retro gaming projects.
 </p>
 
----
-
-## 👨‍💻 About Me
-
-- 🌐 Web developer focused on practical and maintainable applications
-- 🎨 Experienced with front-end development and responsive interfaces
-- ⚙️ Interested in back-end development, databases, and WordPress
-- 🧩 Exploring C and C++ through emulation and retro-gaming projects
-- 🐍 Using Python for experimentation, scripting, and problem solving
-- 🎮 Interested in Game Boy, Dreamcast, Wii, and classic gaming technologies
-- 🔍 Always learning, testing, and improving through personal projects
-
----
-
 ## 🛠️ Technical Skills
 
 ### Web Development
